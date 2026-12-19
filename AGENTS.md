@@ -24,3 +24,12 @@ WoW 1.12 Vanilla addon (Altoholic, backport of the TBC version). No build system
 
 ## Slash commands
 - `/alto search <words>` (max 2 words), `/alto show`, `hide`, `toggle`.
+
+## Git policy
+
+Personal-use fork — no upstream pull requests. Never run `git commit`, `git push`,
+`git pull`, `git merge`, or `git rebase`; only read-only commands (`git diff`,
+`git status`, `git log`, `git show`). Upstream sync is handled by the CI
+`rothiss-sync.yml` (rebase + Discord alert on conflict); leave committing/pushing
+to the maintainer.
+
